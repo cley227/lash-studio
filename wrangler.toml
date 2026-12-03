@@ -1,0 +1,23 @@
+# Arquivo de configuração usado SOMENTE no ambiente local
+# (`npm run dev` / `wrangler pages dev`).
+#
+# Este arquivo não define `pages_build_output_dir` de propósito: assim a
+# Cloudflare Pages não o usa como fonte de configuração em produção.
+# No site publicado, o banco D1 e o KV são conectados pelo painel da
+# Cloudflare em Settings > Bindings, com os nomes DB e MEDIA.
+
+name = "lash-studio"
+compatibility_date = "2025-11-15"
+
+# Os IDs abaixo são apenas marcadores locais. Não são usados em produção.
+# Para rodar localmente com um banco já existente, substitua pelos IDs reais
+# ou use `npx wrangler pages download config SEU-PROJETO`.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lash-studio-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[[kv_namespaces]]
+binding = "MEDIA"
+id = "00000000000000000000000000000000"

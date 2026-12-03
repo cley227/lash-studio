@@ -1,0 +1,14 @@
+{
+  "name": "lash-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site e painel de agendamento para estúdio de cílios",
+  "scripts": {
+    "dev": "wrangler pages dev public --port 8788",
+    "deploy": "wrangler pages deploy public --project-name lash-studio",
+    "check": "wrangler pages dev public --port 8788"
+  },
+  "devDependencies": {
+    "wrangler": "^4.42.0"
+  }
+}

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#241b17" />
+    <title>Painel do studio — Lumière</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/admin/css/admin.css" />
+    <script type="module" src="/admin/js/app.js"></script>
+  </head>
+  <body>
+    <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 3v4M16.5 3v4M3.5 10h17" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="2.8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="6.5" cy="17.5" r="2.8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.8 8.4 20 19M8.8 15.6 20 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="10" r="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m5.5 17 5-4.5 3.2 2.8 2.8-2.3 2 1.8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.6-5 2.6.9-5.6-4-3.9 5.6-.8L12 3.6Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 9h17M9 9v11.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1a1.7 1.7 0 0 0 1.9.3A1.7 1.7 0 0 0 10 3V2.8h4V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-logout" viewBox="0 0 24 24"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M9 12h10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 9a6 6 0 1 0-12 0c0 7-2 7-2 7h16s-2 0-2-7M10 20h4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 4.5 4.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.8a8.5 8.5 0 1 1 16.1-4.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M8.4 7.8c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.6.8c-.1.2-.2.3 0 .6.4.7 1 1.3 1.7 1.8.3.2.5.1.6 0l.7-.7c.2-.2.4-.2.6-.1l1.8.9c.3.1.5.3.5.5 0 .3-.1 1.4-.7 1.9-.6.6-1.5.9-2.5.6-1-.3-2.4-1-3.7-2.2-1.1-1.1-1.9-2.4-2.2-3.4-.3-1-.1-2.2.1-2.9Z" fill="currentColor" opacity=".9"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l.8 12.5h9.4L17.5 7M10 11v5M14 11v5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4ZM13.5 6.5l4 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7.5 8.5 12 4l4.5 4.5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12M7.5 11.5 12 16l4.5-4.5M4 19h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.5 4.5 3.5 7.5 8 8-4.5.5-7.5 3.5-8 8-.5-4.5-3.5-7.5-8-8 4.5-.5 7.5-3.5 8-8Z" fill="currentColor"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 1 0-5.7l2.3-2.3a4 4 0 0 1 5.7 5.7L16.5 13M14 10a4 4 0 0 1 0 5.7l-2.3 2.3a4 4 0 0 1-5.7-5.7L7.5 11" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></symbol>
+    </svg>
+
+    <section class="login-screen" id="login-screen">
+      <div class="login-visual">
+        <div class="login-visual-bg" aria-hidden="true">
+          <img src="/images/hero.jpg" alt="" data-admin-hero />
+        </div>
+        <div class="login-visual-content">
+          <a class="brand brand-light" href="/">
+            <span class="brand-mark" data-admin-brand-mark>L</span>
+            <span class="brand-text"><strong data-admin-brand-name>Lumière</strong><small data-admin-brand-suffix>Lash Studio</small></span>
+          </a>
+          <div>
+            <p class="eyebrow light">Área exclusiva</p>
+            <blockquote>“Cada detalhe do seu studio,<br />em um só lugar.”</blockquote>
+          </div>
+          <p class="login-visual-foot">Gerencie sua agenda, seu portfólio e a presença do seu studio na internet.</p>
+        </div>
+      </div>
+
+      <div class="login-panel">
+        <div class="login-card">
+          <p class="eyebrow">Painel do studio</p>
+          <h1>Bem-vinda de volta</h1>
+          <p class="login-intro">Entre para gerenciar agendamentos, fotos e todo o conteúdo do site.</p>
+
+          <form id="login-form" novalidate>
+            <label class="field">
+              <span>Senha de acesso</span>
+              <div class="input-with-action">
+                <input type="password" id="login-password" autocomplete="current-password" placeholder="Digite sua senha" required />
+                <button type="button" class="input-action" id="toggle-password" aria-label="Mostrar senha"><svg aria-hidden="true"><use href="#i-eye"></use></svg></button>
+              </div>
+            </label>
+            <p class="form-error" id="login-error" role="alert" hidden></p>
+            <button type="submit" class="btn btn-primary btn-block" id="login-submit">Entrar no painel <svg aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+          </form>
+
+          <div class="login-note" id="login-note" hidden></div>
+          <a class="login-back" href="/">← Voltar para o site</a>
+        </div>
+        <p class="login-footer">© <span data-year></span> Lumière Lash Studio · Acesso restrito</p>
+      </div>
+    </section>
+
+    <div class="app-shell" id="app-shell" hidden>
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-head">
+          <a class="brand brand-light" href="/">
+            <span class="brand-mark" data-admin-brand-mark>L</span>
+            <span class="brand-text"><strong data-admin-brand-name>Lumière</strong><small data-admin-brand-suffix>Lash Studio</small></span>
+          </a>
+          <button class="sidebar-close mobile-only" id="sidebar-close" aria-label="Fechar menu"><svg aria-hidden="true"><use href="#i-close"></use></svg></button>
+        </div>
+
+        <nav class="side-nav" aria-label="Menu do painel">
+          <p class="side-label">Gestão</p>
+          <button class="side-link is-active" data-view="dashboard"><svg aria-hidden="true"><use href="#i-grid"></use></svg><span>Visão geral</span></button>
+          <button class="side-link" data-view="bookings"><svg aria-hidden="true"><use href="#i-calendar"></use></svg><span>Agendamentos</span><em class="nav-badge" id="pending-badge" hidden>0</em></button>
+          <p class="side-label">Site</p>
+          <button class="side-link" data-view="services"><svg aria-hidden="true"><use href="#i-scissors"></use></svg><span>Serviços</span></button>
+          <button class="side-link" data-view="gallery"><svg aria-hidden="true"><use href="#i-image"></use></svg><span>Galeria</span></button>
+          <button class="side-link" data-view="testimonials"><svg aria-hidden="true"><use href="#i-star"></use></svg><span>Depoimentos</span></button>
+          <button class="side-link" data-view="content"><svg aria-hidden="true"><use href="#i-layout"></use></svg><span>Conteúdo do site</span></button>
+          <button class="side-link" data-view="schedule"><svg aria-hidden="true"><use href="#i-clock"></use></svg><span>Horários</span></button>
+          <button class="side-link" data-view="settings"><svg aria-hidden="true"><use href="#i-settings"></use></svg><span>Configurações</span></button>
+        </nav>
+
+        <div class="sidebar-foot">
+          <a class="side-link side-link-muted" href="/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-external"></use></svg><span>Ver site publicado</span></a>
+          <div class="side-user">
+            <span class="side-avatar"><svg aria-hidden="true"><use href="#i-user"></use></svg></span>
+            <div><strong>Administradora</strong><small data-admin-studio>Studio Lumière</small></div>
+            <button class="icon-btn icon-btn-sm" id="logout-btn-side" title="Sair"><svg aria-hidden="true"><use href="#i-logout"></use></svg></button>
+          </div>
+        </div>
+      </aside>
+
+      <div class="sidebar-overlay" id="sidebar-overlay" hidden></div>
+
+      <div class="app-main">
+        <header class="topbar">
+          <button class="icon-btn mobile-only" id="sidebar-toggle" aria-label="Abrir menu"><svg aria-hidden="true"><use href="#i-menu"></use></svg></button>
+          <div class="page-heading">
+            <h1 id="page-title">Visão geral</h1>
+            <p id="page-subtitle">Acompanhe o dia a dia do seu studio.</p>
+          </div>
+          <div class="topbar-actions">
+            <button class="icon-btn notify-btn" id="notify-btn" title="Ativar notificações de novos agendamentos" aria-label="Ativar notificações">
+              <svg aria-hidden="true"><use href="#i-bell"></use></svg>
+            </button>
+            <a class="btn btn-outline btn-sm topbar-site" href="/" target="_blank" rel="noopener">Ver site <svg aria-hidden="true"><use href="#i-external"></use></svg></a>
+            <button class="icon-btn topbar-logout" id="logout-btn" title="Sair" aria-label="Sair"><svg aria-hidden="true"><use href="#i-logout"></use></svg></button>
+          </div>
+        </header>
+
+        <main class="view" id="view" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+    <div id="modal-root"></div>
+    <div id="confirm-root"></div>
+  </body>
+</html>
