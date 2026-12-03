@@ -156,6 +156,8 @@ Ainda em **Settings → Variables and Secrets**:
 4. Valor: uma senha forte, com pelo menos 8 caracteres. **Não use** `lash2026demo` no site publicado.
 5. Salve em **Production** (e em Preview, se estiver usando).
 
+> `ADMIN_PASSWORD` é usada para criar o administrador **na primeira inicialização**. Depois disso, troque a senha pelo próprio painel em **Configurações → Senha de acesso**. Alterar o secret depois não muda a senha já criada.
+
 ### 4.8. Publicar novamente
 
 1. Vá em **Deployments** e clique em **Retry deployment** (ou faça um novo commit/push).
@@ -310,6 +312,16 @@ Aguarde 15 minutos. O limite é de 8 tentativas por IP.
 
 **Mudei o conteúdo, mas o site continua igual.**
 Atualize a página com `Ctrl + F5`. O painel salva imediatamente no banco.
+
+**Esqueci a senha do painel.**
+No painel da Cloudflare, abra o banco D1 e execute:
+
+```sql
+DELETE FROM admin WHERE id = 1;
+DELETE FROM sessions;
+```
+
+Faça um novo deploy e o administrador será recriado com o valor atual de `ADMIN_PASSWORD`. Isso encerra todas as sessões abertas, mas não apaga agendamentos, fotos, serviços ou textos.
 
 **Quero recomeçar o banco local.**
 Pare o servidor, apague a pasta `.wrangler` e rode `npm run dev` novamente.
