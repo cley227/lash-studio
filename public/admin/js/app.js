@@ -90,9 +90,9 @@ async function init() {
 
 function applyBranding(content) {
   if (!content?.brand) return;
-  const name = content.brand.name || "Lumière";
-  const suffix = content.brand.suffix || "Lash Studio";
-  const mark = (name.trim().charAt(0) || "L").toUpperCase();
+  const name = content.brand.name || "Ana Lash";
+  const suffix = content.brand.suffix || "Studio";
+  const mark = (name.trim().charAt(0) || "A").toUpperCase();
 
   qsa("[data-admin-brand-name]").forEach((node) => {
     node.textContent = name;
@@ -235,7 +235,8 @@ function setPage(title, subtitle) {
   const subtitleNode = qs("#page-subtitle");
   if (titleNode) titleNode.textContent = title;
   if (subtitleNode) subtitleNode.textContent = subtitle;
-  document.title = `${title} — Painel Lumière`;
+  const brandName = qs("[data-admin-brand-name]")?.textContent?.trim() || "Ana Lash";
+  document.title = `${title} — Painel ${brandName}`;
 }
 
 async function loadView(view, params = {}) {
@@ -342,7 +343,7 @@ function setupNotificationsButton() {
   updateNotifyButton();
   button.addEventListener("click", async () => {
     if (Notification.permission === "granted") {
-      new Notification("Lumière Lash Studio", {
+      new Notification("Ana Lash Studio", {
         body: "Notificações já estão ativas neste navegador.",
         icon: "/favicon.svg",
       });

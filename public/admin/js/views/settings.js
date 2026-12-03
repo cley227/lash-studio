@@ -277,7 +277,7 @@ async function requestNotifications() {
   }
 
   if (Notification.permission === "granted") {
-    new Notification("Lumière Lash Studio", {
+    new Notification("Ana Lash Studio", {
       body: "As notificações estão funcionando. Você será avisada quando chegar um novo pedido.",
       icon: "/favicon.svg",
     });

@@ -110,7 +110,7 @@ function render() {
           "Nome, contatos, cores e logotipo do studio.",
           `
             <div class="field-row">
-              ${textField("Nome da marca", "brand.name", c.brand.name, { maxlength: 40, placeholder: "Lumière" })}
+              ${textField("Nome da marca", "brand.name", c.brand.name, { maxlength: 40, placeholder: "Ana Lash" })}
               ${textField("Complemento do nome", "brand.suffix", c.brand.suffix, { maxlength: 40, placeholder: "Lash Studio" })}
             </div>
             ${textField("Frase da marca", "brand.tagline", c.brand.tagline, { maxlength: 140, hint: "aparece no rodapé" })}

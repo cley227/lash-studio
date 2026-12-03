@@ -5,7 +5,7 @@
   "description": "Site e painel de agendamento para estúdio de cílios",
   "scripts": {
     "dev": "wrangler pages dev public --port 8788",
-    "deploy": "wrangler pages deploy public --project-name lash-studio",
+    "deploy": "wrangler pages deploy public --project-name lash-studio --branch main",
     "check": "wrangler pages dev public --port 8788"
   },
   "devDependencies": {

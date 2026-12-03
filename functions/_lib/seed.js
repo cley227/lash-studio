@@ -5,15 +5,15 @@
 
 export const DEFAULT_CONTENT = {
   brand: {
-    name: "Lumière",
-    suffix: "Lash Studio",
+    name: "Ana Lash",
+    suffix: "Studio",
     tagline: "Seu olhar, sua assinatura.",
     logoUrl: "",
     primaryColor: "#2b211d",
     accentColor: "#b08d57",
     whatsapp: "5511999999999",
-    instagram: "lumiere.lashstudio",
-    email: "contato@lumiere.com.br",
+    instagram: "ana.lashstudio",
+    email: "contato@analashstudio.com.br",
   },
   hero: {
     eyebrow: "Extensão de cílios · São Paulo",
@@ -30,7 +30,7 @@ export const DEFAULT_CONTENT = {
     eyebrow: "O studio",
     title: "Beleza nos detalhes, cuidado em cada fio",
     text:
-      "O Lumière nasceu do encanto por olhares naturais e marcantes. Cada atendimento é feito com calma, técnica e atenção ao formato dos seus olhos — para um resultado que valoriza o que você já tem de mais bonito, sem exageros. Um espaço reservado, produtos de alta qualidade e um café para deixar o seu momento ainda mais leve.",
+      "O estúdio Ana Lash nasceu do encanto por olhares naturais e marcantes. Cada atendimento é feito com calma, técnica e atenção ao formato dos seus olhos — para um resultado que valoriza o que você já tem de mais bonito, sem exageros. Um espaço reservado, produtos de alta qualidade e um café para deixar o seu momento ainda mais leve.",
     imageUrl: "/images/about.jpg",
     signature: "— Ana Clara, lash artist",
     stats: [
@@ -45,7 +45,7 @@ export const DEFAULT_CONTENT = {
       "https://www.google.com/maps/search/?api=1&query=Rua+das+Flores+123+Jardins+Sao+Paulo",
     hoursNote: "",
     whatsappMessage:
-      "Olá! Vim pelo site e gostaria de saber mais sobre os agendamentos do Lumière.",
+      "Olá! Vim pelo site e gostaria de saber mais sobre os agendamentos da Ana Lash.",
   },
   booking: {
     eyebrow: "Agende seu horário",
@@ -74,7 +74,7 @@ export const DEFAULT_CONTENT = {
     },
     contact: {
       eyebrow: "Onde estamos",
-      title: "Venha viver o Lumière",
+      title: "Venha viver a experiência Ana Lash",
       subtitle:
         "Atendimento com hora marcada para você ter toda a atenção que merece.",
     },
@@ -83,9 +83,9 @@ export const DEFAULT_CONTENT = {
     text: "Feito com carinho para realçar o seu olhar.",
   },
   seo: {
-    title: "Lumière Lash Studio — Extensão de cílios em São Paulo",
+    title: "Ana Lash Studio — Extensão de cílios em São Paulo",
     description:
-      "Extensão de cílios fio a fio, volume brasileiro e manutenção com atendimento exclusivo. Agende seu horário online no Lumière Lash Studio.",
+      "Extensão de cílios fio a fio, volume brasileiro e manutenção com atendimento exclusivo. Agende seu horário online no Ana Lash Studio.",
   },
 };
 

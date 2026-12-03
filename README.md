@@ -1,6 +1,9 @@
-# Lumière Lash Studio
+# Ana Lash Studio
 
 Site de agendamento para estúdio de cílios, com painel administrativo próprio, feito para rodar **100% grátis** na Cloudflare Pages.
+
+**Site publicado:** <https://lash-studio-doj.pages.dev>  
+**Painel:** <https://lash-studio-doj.pages.dev/admin>
 
 - Site público em português, responsivo e otimizado para celular.
 - Agendamento online: serviço → data → horário → dados da cliente.
@@ -36,6 +39,18 @@ Pré-requisitos: **Node.js 20 ou superior** e npm.
 cd lash-studio
 npm install
 npm run dev
+```
+
+Se o PowerShell bloquear o `npm.ps1` por política de execução, use:
+
+```powershell
+npm.cmd run dev
+```
+
+Ou diretamente:
+
+```powershell
+npx.cmd wrangler pages dev public --port 8788
 ```
 
 Abra **http://127.0.0.1:8788**.
@@ -125,7 +140,7 @@ O KV foi escolhido no lugar do R2 porque o plano gratuito do R2 exige cartão de
 1. Vá em **Workers & Pages → Create → Pages → Connect to Git**.
 2. Autorize o GitHub e selecione o repositório `lash-studio`.
 3. Configurações do build:
-   - **Project name:** `lash-studio` (vira `https://lash-studio.pages.dev`; se já estiver em uso, escolha outro nome).
+   - **Project name:** `lash-studio` (neste projeto, o endereço ficou `https://lash-studio-doj.pages.dev`; se o nome já estiver em uso, escolha outro).
    - **Production branch:** `main`.
    - **Framework preset:** `None`.
    - **Build command:** deixe **vazio**.
@@ -162,8 +177,14 @@ Ainda em **Settings → Variables and Secrets**:
 
 1. Vá em **Deployments** e clique em **Retry deployment** (ou faça um novo commit/push).
 2. Aguarde o status **Success**.
-3. Abra `https://SEU-PROJETO.pages.dev`.
-4. Abra `https://SEU-PROJETO.pages.dev/admin` e entre com a senha definida em `ADMIN_PASSWORD`.
+3. Abra `https://lash-studio-doj.pages.dev`.
+4. Abra `https://lash-studio-doj.pages.dev/admin` e entre com a senha definida em `ADMIN_PASSWORD`.
+
+Também é possível publicar direto da pasta do projeto, sem passar pelo GitHub:
+
+```powershell
+npm run deploy
+```
 
 No primeiro acesso, o D1 é inicializado automaticamente com as tabelas, os serviços, a galeria e os depoimentos de exemplo.
 
@@ -246,13 +267,20 @@ A partir daí, cada novo pedido de agendamento chega no Telegram.
 
 ## 7. Atualizações e backup
 
-### Atualizar o site
-Cada `git push` na branch `main` gera um novo deploy automático na Cloudflare.
+### Atualizar o site com Git
+Se o projeto estiver conectado ao GitHub no Cloudflare Pages, cada `git push` na branch `main` gera um novo deploy automático.
 
 ```powershell
 git add .
 git commit -m "Atualiza textos e fotos"
 git push
+```
+
+### Atualizar o site manualmente
+Se estiver usando deploy direto pela linha de comando:
+
+```powershell
+npm run deploy
 ```
 
 ### Backup do banco
@@ -373,4 +401,4 @@ Pare o servidor, apague a pasta `.wrangler` e rode `npm run dev` novamente.
 - Fontes: Google Fonts (Cormorant Garamond e Jost).
 - Hospedagem, banco e armazenamento: Cloudflare Pages, D1 e KV.
 
-Feito para o **Lumière Lash Studio**. Personalize os textos e as fotos no painel para deixar o site com a sua identidade.
+Feito para o **Ana Lash Studio**. Personalize os textos e as fotos no painel para deixar o site com a sua identidade.
